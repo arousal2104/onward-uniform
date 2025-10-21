@@ -1,0 +1,324 @@
+@use "../1-tools/vars";
+.service-document-hero {
+    position: relative;
+    height: calc(612 / 1960 * 100vw);
+    padding: calc(188 / 1960 * 100vw) 0 0;
+
+    @media #{vars.$sp} {
+        height: calc(863 / 780 * 100vw);
+        padding: calc(438 / 780 * 100vw) 0 0;
+    }
+
+    &__bg {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        z-index: 10;
+        background: url("../img/service-document/bg-hero-service-document.webp") no-repeat top center / cover;
+
+        @media #{vars.$sp} {
+            background: url("../img/service-document/bg-hero-service-document-sp.webp") no-repeat top right / 100% auto;
+        }
+    }
+
+    &__ttl {
+        position: relative;
+        z-index: 20;
+
+        em {
+            width: max-content;
+            font-size: calc(50 / 1960 * 100vw);
+            line-height: 1;
+            margin-bottom: calc(12 / 1960 * 100vw);
+
+            @media #{vars.$sp} {
+                font-size: calc(80 / 780 * 100vw);
+                line-height: 1.4;
+                margin-bottom: calc(48 / 780 * 100vw);
+            }
+        }
+
+        span {
+            padding-top: calc(12 / 1960 * 100vw);
+            font-size: calc(32 / 1960 * 100vw);
+
+            @media #{vars.$sp} {
+                padding-top: calc(48 / 780 * 100vw);
+                font-size: calc(40 / 780 * 100vw);
+                line-height: 1.7;
+            }
+        }
+    }
+
+    &__txt {
+        margin-top: calc(24 / 1960 * 100vw);
+        font-family: vars.$ff-YuMincho;
+        font-size: calc(18 / 1960 * 100vw);
+        line-height: calc(45 / 18);
+        position: relative;
+        z-index: 20;
+
+        @media #{vars.$sp} {
+            margin-top: calc(120 / 780 * 100vw);
+            font-size: calc(36 / 780 * 100vw);
+            line-height: 2.2;
+        }
+    }
+    
+}
+
+
+.service-document {
+    margin: 72px auto 160px;
+
+    @media #{vars.$sp} {
+       margin-top: calc(468 / 780 * 100vw);
+    }
+
+    +* {
+        margin-top: 160px;
+    }
+
+    &__tab {
+      +* {
+          margin-top: 72px;
+      }
+
+      > .flex {
+        flex-flow: row nowrap;
+        justify-content: flex-start;
+
+        border-bottom: 1px solid #EAEAEA;
+      }
+    }
+
+    &__tab-item {
+      width: calc(100% / 5);
+
+      @media #{vars.$sp} {
+        width: calc(100% / 3);
+      }
+
+      a {
+        display: block;
+        width: 100%;
+        text-align: center;
+        padding: 20px 0;
+        font-family: vars.$ff-YuMincho;
+        font-size: 18px;
+
+        &:hover {
+          opacity: 1;
+          color: vars.$primary-color;
+        }
+
+        @media #{vars.$sp} {
+          font-size: 14px;
+        }
+      }
+    }
+
+    &__list {
+        width: 1136px;
+        display: flex;
+        justify-content: flex-start;
+        gap: 0 24px;
+        margin: auto;
+        +* {
+          margin-top: 72px;
+        }
+    
+        @media #{vars.$sp} {
+          width: 100%;
+          margin: calc(160 / 780 * 100vw) auto 0;
+          justify-content: center;
+          align-items: baseline;
+          flex-flow: row wrap;
+          gap: 0 10px; 
+        }
+    
+      }
+    
+      &__item {
+        width: 100%;
+        padding: 40px 0;
+        border-bottom: 1px solid #EAEAEA;
+
+        &:nth-of-type(1) {
+          border-top: 1px solid #EAEAEA;
+        }
+
+        &.flex {
+          gap: 40px;
+          flex-flow: row;
+
+          @media #{vars.$sp} {
+            gap: 40px;
+            flex-flow: column;
+          }
+        }
+    
+        @media #{vars.$sp} {
+          width: 100%;
+    
+          a {
+            display: flex;
+            flex-flow: column;
+          }
+        }
+      }
+    
+      &__thumb {
+        width: 267px;
+        aspect-ratio: 16 / 9;
+        margin-bottom: 24px;
+        text-align: center;
+        @media #{vars.$sp} {
+          margin: auto;
+        }
+        img {
+          object-fit: contain;
+        }
+    
+        a {
+          width: 100%;
+          height: 100%;
+        }
+      }
+
+      &__dec {
+        
+        width: 829px;
+
+        @media #{vars.$sp} {
+          width: 100%;
+        }
+
+        &.flex {
+          flex-flow: column;
+          align-items: flex-start;
+        }
+      }
+    
+      &__category {
+        display: inline-block;
+        font-size: 16px;
+        line-height: 1;
+        color: #fff;
+        border-radius: 2px;
+        padding: 8px 16px;
+        background-color: vars.$secondary-color;
+
+        @media #{vars.$sp} {
+          font-size: calc(30 / 780 * 100vw);
+        }
+
+        +* {
+          margin-top: 16px;
+        }
+      }
+  
+      &__heading {
+        display: block;
+        font-size: 20px;
+        font-weight: 600;
+        font-family: vars.$ff-YuMincho;
+        font-style: normal;
+        line-height: calc(38 / 20);
+        margin-top: 16px;
+        display: -webkit-box;
+        -webkit-box-orient: vertical;
+        -webkit-line-clamp: 2;
+        overflow: hidden;
+
+        @media #{vars.$sp} {
+          font-size: calc(36 / 780 * 100vw);
+        }
+
+        +* {
+          margin-top: 24px;
+        }
+      }
+
+      &__lead {
+        display: block;
+        font-size: 16px;
+        line-height: calc(30 / 16);
+
+        display: -webkit-box;
+        -webkit-box-orient: vertical;
+        -webkit-line-clamp: 2;
+        overflow: hidden;
+
+        @media #{vars.$sp} {
+          margin-top: calc(8 / 780 * 100vw);
+        }
+      }
+
+      &__btn {
+        margin: 48px auto 0;
+
+        @media #{vars.$sp} {
+          margin-top: calc(32 / 780 * 100vw);
+          width: 88%;
+        }
+        
+        > .btn {
+          @media #{vars.$sp} {
+            width: 100%;
+          }
+        }
+      }
+
+      &__thanks {
+        margin: 326px auto 268px;
+
+        @media #{vars.$sp} {
+          margin: calc(280 / 780 *100vw) auto calc(380 / 780 *100vw);
+        }
+        
+        &.flex {
+          flex-flow: column;
+          justify-content: center;
+          text-align: center;
+        }
+        &__ttl {
+          font-family: vars.$ff-YuMincho;
+          font-weight: 600;
+          font-size: 32px;
+          line-height: calc(60 / 32);
+
+          @media #{vars.$sp} {
+            font-size: 24px;
+          }
+
+          +* {
+            margin-top: 32px;
+          }
+        }
+
+        &__txt { 
+          font-family: vars.$ff-YuMincho;
+          font-size: 18px;
+          line-height: calc(45 / 18);
+
+          +* {
+            margin-top: 64px;
+          }
+        }
+
+        &__btn {
+          @media #{vars.$sp} {
+            width: 88%;
+          }
+          
+          a {
+            @media #{vars.$sp} {
+              width: 100%;
+            }
+          }
+        }
+      }
+}

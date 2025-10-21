@@ -1,0 +1,108 @@
+{% extends "layout/default.njk" %}
+
+{# Custom SEO tags, leave blank to apply the default values #}
+{% set title = "" %}
+{% set description = "" %}
+{% set keywords = "" %}
+
+{# Page settings and also body class #}
+{% set page = "" %}
+
+{# Custom tags before </head> #}
+{% block customHead %}
+{% endblock %}
+
+{# Custom relative path #}
+{% set path = "." %}
+
+{# Custom tags before </body> #}
+{% block customJs %}
+{% endblock %}
+
+{# Main content #}
+{% block content %}
+
+<main>
+
+    <!-- hero -->
+    <section id="news-list-hero" class="news-list-hero">
+        <div class="news-list-hero__bg fadein-up-zoom02"></div>
+        <div class="container">
+            <h1 class="ttl-secondary ttl-secondary--al news-list-hero__ttl">
+                <em class="fadein-txt-w2">NEWS</em>
+                <span class="fadein-line2"><i class="fadein-txt-w2">お知らせ</i></span>
+            </h1>
+        </div>
+    </section>
+
+        <!-- お知らせ -->
+        <section id="news-list" class="news-list container">
+            <ul class="news-list__list">
+                <li class="news-list__item">
+                    <a href="/news-detail/">
+                        <span class="news-list__day">2023.11.23</span>
+                        <span class="news-list__category">カテゴリ名</span>
+                        <h3 class="news-list__heading">お知らせタイトルが入ります。</h3>
+                    </a>
+                </li>
+                <li class="news-list__item">
+                    <a href="/news-detail/">
+                        <span class="news-list__day">2023.11.23</span>
+                        <span class="news-list__category">カテゴリ名</span>
+                        <h3 class="news-list__heading">
+                            お知らせタイトルが入ります。お知らせタイトルが入ります。お知らせタイトルが入ります。お知らせタイトルが入ります。お知らせタイトルが入ります。お知らせタイトルが入ります。お知らせタイトルが入ります。
+                        </h3>
+                    </a>
+                </li>
+                <li class="news-list__item">
+                    <a href="/news-detail/">
+                        <span class="news-list__day">2023.11.23</span>
+                        <span class="news-list__category">カテゴリ名</span>
+                        <h3 class="news-list__heading">お知らせタイトルが入ります。</h3>
+                    </a>
+                </li>
+                <li class="news-list__item">
+                    <a href="/news-detail/">
+                        <span class="news-list__day">2023.11.23</span>
+                        <span class="news-list__category">カテゴリ名</span>
+                        <h3 class="news-list__heading">
+                            お知らせタイトルが入ります。お知らせタイトルが入ります。お知らせタイトルが入ります。お知らせタイトルが入ります。お知らせタイトルが入ります。お知らせタイトルが入ります。お知らせタイトルが入ります。
+                        </h3>
+                    </a>
+                </li>
+                <li class="news-list__item">
+                    <a href="/news-detail/">
+                        <span class="news-list__day">2023.11.23</span>
+                        <span class="news-list__category">カテゴリ名</span>
+                        <h3 class="news-list__heading">お知らせタイトルが入ります。</h3>
+                    </a>
+                </li>
+
+                <li class="news-list__item">
+                    <a href="/news-detail/">
+                        <span class="news-list__day">2023.11.23</span>
+                        <span class="news-list__category">カテゴリ名</span>
+                        <h3 class="news-list__heading">お知らせタイトルが入ります。</h3>
+                    </a>
+                </li>
+
+                <li class="news-list__item">
+                    <a href="/news-detail/">
+                        <span class="news-list__day">2023.11.23</span>
+                        <span class="news-list__category">カテゴリ名</span>
+                        <h3 class="news-list__heading">お知らせタイトルが入ります。</h3>
+                    </a>
+                </li>
+                <li class="news-list__item">
+                    <a href="/news-detail/">
+                        <span class="news-list__day">2023.11.23</span>
+                        <span class="news-list__category">カテゴリ名</span>
+                        <h3 class="news-list__heading">お知らせタイトルが入ります。</h3>
+                    </a>
+                </li>
+            </ul>
+            {% include 'component/pagination.njk' %}
+        </section>
+</main>
+
+{% endblock %}

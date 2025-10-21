@@ -1,0 +1,124 @@
+{% extends "layout/default.njk" %}
+
+{# Custom SEO tags, leave blank to apply the default values #}
+{% set title = "" %}
+{% set description = "" %}
+{% set keywords = "" %}
+
+{# Page settings and also body class #}
+{% set page = "" %}
+
+{# Custom tags before </head> #}
+{% block customHead %}
+{% endblock %}
+
+{# Custom relative path #}
+{% set path = "." %}
+
+{# Custom tags before </body> #}
+{% block customJs %}
+{% endblock %}
+
+{# Main content #}
+{% block content %}
+
+<main class="no-of">
+
+    <!-- 実績・事例 -->
+    <section id="case-detail" class="case-detail">
+        <div class="container flex">
+
+            <article class="case-detail__article">
+
+                <div class="case-detail__article__heading">
+                    <span class="case-detail__article__category"><a href="#">ワーキング</a></span>
+                    <h1 class="case-detail__article__ttl flex">
+                        <span class="case-detail__article__lead">設備・清掃スタッフの統一感を表現</span>
+                        <span class="case-detail__article__client-name">関電ファシリティーズ株式会社様</span>
+                        <span class="case-detail__article__uniform-name">ビルメンテナンス（設備・清掃）用ユニフォーム</span>
+                    </h1>
+                    <div class="case-detail__slider">
+                        <ul id="slick-case-detail-sp" class="case-detail__slider--current sp-only">
+                            <li><img src="https://placehold.jp/5E8E9D/ffffff/600x348.png" alt=""></li>
+                            <li><img src="https://placehold.jp/12404E/ffffff/600x348.png" alt=""></li>
+                            <li><img src="https://placehold.jp/0D72CE/ffffff/600x348.png" alt=""></li>
+                            <li><img src="https://placehold.jp/1A4181/ffffff/600x348.png" alt=""></li>
+                        </ul>
+                        <ul id="thumbnail-case-detail-sp" class="case-detail__slider--thumbnail sp-only">
+                            <li><img src="https://placehold.jp/5E8E9D/ffffff/78x78.png" alt=""></li>
+                            <li><img src="https://placehold.jp/12404E/ffffff/78x78.png" alt=""></li>
+                            <li><img src="https://placehold.jp/0D72CE/ffffff/78x78.png" alt=""></li>
+                            <li><img src="https://placehold.jp/1A4181/ffffff/78x78.png" alt=""></li>
+                        </ul>
+                    </div>
+                    <span class="case-detail__article__txt">トータルファシリティマネジメントをワンストップで行い、高い技術力と信頼性を持つ関電ファシリティーズ様。設備・清掃の皆さまの統一感と高いデザイン性を兼ね備えたユニフォームは、関電ファシリティーズ様のイメージを強力にバックアップ。また汚れ対策や耐久性、安全性、収納力など特に機能面においては従業員様のご希望やご要望に寄り添いながら細部までこだわり抜いたユニフォームです。</span>
+                </div>
+
+                
+               
+
+                <div class="case-detail__article__toc">
+                    <h2 class="case-detail__article__toc__heading">目次</h2>
+                    <ul class="case-detail__article__toc__list">
+                        <li class="case-detail__article__toc__item"><a href="#">目次が入ります。目次が入ります。目次が入ります。目次が入ります。</a></li>
+                        <li class="case-detail__article__toc__item"><a href="#">目次が入ります</a></li>
+                        <li class="case-detail__article__toc__item"><a href="#">目次が入ります</a></li>
+                        <li class="case-detail__article__toc__item"><a href="#">目次が入ります</a></li>
+                    </ul>
+                </div>
+
+                <div class="case-detail__article__body">
+                    <h3>導入前の課題について</h3>
+                    <h5>導入前の課題について教えてください。</h5>
+                    <p>テキストが入ります。テキストが入ります。テキストが入ります。テキストが入ります。テキストが入ります。テキストが入ります。テキストが入ります。テキストが入ります。テキストが入ります。テキストが入ります。テキストが入ります。テキストが入ります。テキストが入ります。テキストが入ります。テキストが入ります。テキストが入ります。テキストが入ります。テキストが入ります。テキストが入ります。テキストが入ります。テキストが入ります。テキストが入ります。テキストが入ります。テキストが入ります。</p>
+                    <img src="https://placehold.jp/784x498.png" alt="">
+
+                    <h3>●●について</h3>
+                    <h4>小見出し（タイトル）が入ります。小見出し（タイトル）が入ります。小見出し（タイトル）が入ります。小見出し（タイトル）が入ります。</h4>
+                    <p>テキストが入ります。テキストが入ります。テキストが入ります。テキストが入ります。テキストが入ります。テキストが入ります。テキストが入ります。テキストが入ります。テキストが入ります。テキストが入ります。テキストが入ります。テキストが入ります。テキストが入ります。テキストが入ります。テキストが入ります。テキストが入ります。テキストが入ります。テキストが入ります。テキストが入ります。テキストが入ります。テキストが入ります。テキストが入ります。テキストが入ります。テキストが入ります。</p>
+                    <img src="https://placehold.jp/784x498.png" alt="">
+
+                    <h3>最後に</h3>
+                    <h5>テキストが入ります。テキストが入ります。テキストが入ります。テキストが入ります。テキストが入ります。テキストが入ります。</h5>
+                    <p>テキストが入ります。テキストが入ります。テキストが入ります。テキストが入ります。テキストが入ります。テキストが入ります。テキストが入ります。テキストが入ります。テキストが入ります。テキストが入ります。テキストが入ります。テキストが入ります。テキストが入ります。テキストが入ります。テキストが入ります。テキストが入ります。テキストが入ります。テキストが入ります。テキストが入ります。テキストが入ります。テキストが入ります。テキストが入ります。テキストが入ります。テキストが入ります。</p>
+                    <img src="https://placehold.jp/784x498.png" alt="">
+
+                </div>
+                
+            </article>
+
+            <div class="case-detail__side">
+                <div class="case-detail__slider">
+                    <ul id="slick-case-detail" class="case-detail__slider--current pc-only">
+                        <li><img src="https://placehold.jp/5E8E9D/ffffff/600x348.png" alt=""></li>
+                        <li><img src="https://placehold.jp/12404E/ffffff/600x348.png" alt=""></li>
+                        <li><img src="https://placehold.jp/0D72CE/ffffff/600x348.png" alt=""></li>
+                        <li><img src="https://placehold.jp/1A4181/ffffff/600x348.png" alt=""></li>
+                    </ul>
+                    <ul id="thumbnail-case-detail" class="case-detail__slider--thumbnail pc-only">
+                        <li><img src="https://placehold.jp/5E8E9D/ffffff/78x78.png" alt=""></li>
+                        <li><img src="https://placehold.jp/12404E/ffffff/78x78.png" alt=""></li>
+                        <li><img src="https://placehold.jp/0D72CE/ffffff/78x78.png" alt=""></li>
+                        <li><img src="https://placehold.jp/1A4181/ffffff/78x78.png" alt=""></li>
+                    </ul>
+                </div>
+                <aside class="aside">
+                    {% include 'component/aside-document.njk' %}
+                    {% include 'component/aside-category.njk' %}
+                    {% include 'component/aside-contact.njk' %}
+                </aside>
+                
+            </div>
+
+        </div>
+    </section>
+
+    <!-- お問合せ -->
+    {% include 'partial/to-contact.njk' %}
+
+    <!-- サービス資料・お役立ち資料はこちら -->
+    {% include 'partial/to-service-document.njk' %}
+
+</main>
+
+{% endblock %}

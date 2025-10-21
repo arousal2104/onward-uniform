@@ -1,0 +1,227 @@
+@use "../1-tools/vars";
+.column-list-hero {
+    position: relative;
+    height: calc(612 / 1960 * 100vw);
+    padding: calc(188 / 1960 * 100vw) 0 0;
+
+    @media #{vars.$sp} {
+        height: calc(863 / 780 * 100vw);
+        padding: calc(536 / 780 * 100vw) 0 0;
+    }
+
+    &__bg {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        z-index: 10;
+        background: url("../img/column/bg-hero-column.webp") no-repeat top center / cover;
+
+        @media #{vars.$sp} {
+            background: url("../img/column/bg-hero-column-sp.webp") no-repeat top right / 100% auto;
+        }
+    }
+
+    &__ttl {
+        position: relative;
+        z-index: 20;
+
+        em {
+            font-size: calc(50 / 1960 * 100vw);
+            line-height: 1;
+            margin-bottom: calc(12 / 1960 * 100vw);
+
+            @media #{vars.$sp} {
+                font-size: calc(80 / 780 * 100vw);
+                line-height: 1.4;
+                margin-bottom: calc(48 / 780 * 100vw);
+            }
+        }
+
+        span {
+            padding-top: calc(12 / 1960 * 100vw);
+            font-size: calc(32 / 1960 * 100vw);
+
+            @media #{vars.$sp} {
+                padding-top: calc(48 / 780 * 100vw);
+                font-size: calc(40 / 780 * 100vw);
+                line-height: 1.7;
+            }
+        }
+    }
+
+    &__txt {
+        margin-top: calc(24 / 1960 * 100vw);
+        font-family: vars.$ff-YuMincho;
+        font-size: calc(18 / 1960 * 100vw);
+        line-height: calc(45 / 18);
+        position: relative;
+        z-index: 20;
+
+        @media #{vars.$sp} {
+            margin-top: calc(120 / 780 * 100vw);
+            font-size: calc(36 / 780 * 100vw);
+            line-height: 2.2;
+        }
+    }    
+}
+
+.column-list {
+    margin: 72px auto 160px;
+
+    @media #{vars.$sp} {
+       margin-top: calc(388 / 780 * 100vw);
+    }
+
+    &.flex {
+        flex-flow: row;
+        gap: 80px;
+
+        @media #{vars.$sp} {
+            flex-flow: column;
+        }
+    }
+
+    +* {
+        margin-top: 160px;
+    }
+
+    &__article {
+        width: 864px;
+
+        @media #{vars.$sp} {
+            width: 100%;
+        }
+    }
+    
+    &__list {
+        display: flex;
+        flex-flow: column;
+
+        +* {
+            margin-top: 72px;
+        }
+    }
+
+    &__item {
+        border-bottom: 1px solid #EAEAEA;
+        @media #{vars.$sp} {
+            width: 100%;
+        }
+        
+        > .flex  {
+            flex-flow: row nowrap;
+            padding: 40px 0;
+            gap: 40px;
+
+            @media #{vars.$sp} {
+                padding: 24px 0;
+                gap: 16px;
+                flex-flow: column wrap;
+            }
+        }
+
+    }
+
+    &__thumb {
+        width: 208px;
+        text-align: center;
+        @media #{vars.$sp} {
+            width: 100%;
+        }
+        img {
+            width: auto;
+            height: 140px;
+            object-fit: contain;
+            @media #{vars.$sp} {
+                height: auto;
+                width: 100%;
+            }
+        }
+    }
+
+    &__desc {
+        width: 616px;
+        @media #{vars.$sp} {
+            width: 100%;
+        }
+    }
+
+    &__day {
+        display: inline-block;
+        font-size: 16px;
+        +* {
+            margin-left: 24px;
+        }
+    }
+
+    &__category {
+        display: inline-block;
+        font-size: 16px;
+        color: #A5A5A5;
+        padding-left: 16px;
+        position: relative;
+    
+        &::after {
+          content: "";
+          position: absolute;
+          width: 8px;
+          height: 2px;
+          background-color: #9EC9B9;
+          top: 0;
+          bottom: 0;
+          left: 0;
+          margin: auto;
+        }
+
+        +* {
+            margin-top: 16px;
+        }
+    }
+
+    &__heading {
+        font-family: vars.$ff-YuMincho;
+        font-weight: 600;
+        font-size: 20px;
+        line-height: calc(28 / 20);
+        display: -webkit-box;
+        -webkit-box-orient: vertical;
+        -webkit-line-clamp: 2;
+        overflow: hidden;
+
+        @media #{vars.$sp} {
+            font-size: 18px;
+        }
+
+        +* {
+            margin-top: 16px;
+        }
+    }
+
+    &__lead {
+        font-size: 16px;
+        line-height: calc(25 / 16);
+        display: -webkit-box;
+        -webkit-box-orient: vertical;
+        -webkit-line-clamp: 4;
+        overflow: hidden;
+    }
+
+    &__side {
+        width: 352px;
+        margin-top: 40px;
+
+        @media #{vars.$sp} {
+            width: 100%;
+            margin: 0 auto;
+        }
+
+        > .aside {
+            padding-left: 0;
+            .sticky {
+                padding-left: 0;
+            }
+        }
+    }  
+}

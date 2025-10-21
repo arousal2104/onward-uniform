@@ -1,0 +1,340 @@
+@use "../1-tools/vars";
+/*
+  ----------------
+  ボタン
+  ----------------
+*/
+.btn {
+  width: 440px;
+  border-radius: 4px;
+  text-align: center;
+  font-size: 24px;
+  font-weight: bold;
+  line-height: calc(40 / 24);
+  position: relative;
+  letter-spacing: 0.06em;
+  cursor: pointer;
+
+  &--primary {
+    background-color: vars.$primary-color;
+    color: #fff;
+    border: 1px solid vars.$primary-color;
+    transition: all .2s linear;
+
+    &::after {
+      content: "";
+      position: absolute;
+      width: 60px;
+      height: 7px;
+      top: 0;
+      bottom: 0;
+      right: -28px;
+      margin: auto;
+      background: url("../img/common/icon-arrow-primary.svg") no-repeat top left / 100% auto;
+      -webkit-filter: drop-shadow(3px 3px 6px rgba(0, 0, 0, 0.5));
+      filter: drop-shadow(3px 3px 6px rgba(0, 0, 0, 0.5));
+    }
+
+    &:hover {
+      background-color: #fff;
+      color: vars.$primary-color;
+      opacity: 1;
+      &::after {
+        right: -32px;
+      }
+    }
+  }
+
+  &--secondary {
+    background-color: vars.$secondary-color;
+    color: #fff;
+    border: 1px solid vars.$secondary-color;
+    transition: all .2s linear;
+
+    &::after {
+      content: "";
+      position: absolute;
+      width: 60px;
+      height: 7px;
+      top: 0;
+      bottom: 0;
+      right: -28px;
+      margin: auto;
+      background: url("../img/common/icon-arrow-secondary.svg") no-repeat top left / 100% auto;
+      -webkit-filter: drop-shadow(3px 3px 6px rgba(0, 0, 0, 0.5));
+      filter: drop-shadow(3px 3px 6px rgba(0, 0, 0, 0.5));
+    }
+
+    &:hover {
+      background-color: #fff;
+      color: vars.$secondary-color;
+      opacity: 1;
+      &::after {
+        right: -32px;
+      }
+    }
+  }
+
+  &--tertiary {
+    position: relative;
+    background-color: vars.$tertiary-color;
+    color: #fff;
+    border: 1px solid vars.$tertiary-color;
+    transition: all .2s linear;
+
+    &::after {
+      content: "";
+      position: absolute;
+      width: 60px;
+      height: 7px;
+      top: 0;
+      bottom: 0;
+      right: -28px;
+      margin: auto;
+      background: url("../img/common/icon-arrow-tertiary.svg") no-repeat top left / 100% auto;
+      -webkit-filter: drop-shadow(3px 3px 6px rgba(0, 0, 0, 0.5));
+      filter: drop-shadow(3px 3px 6px rgba(0, 0, 0, 0.5));
+    }
+
+    &:hover {
+      background-color: #fff;
+      color: vars.$tertiary-color;
+      opacity: 1;
+      &::after {
+        right: -32px;
+      }
+    }
+  }
+
+  &--quaternary {
+    position: relative;
+    background-color: vars.$quaternary-color;
+    color: #fff;
+
+    &::after {
+      content: "";
+      position: absolute;
+      width: 60px;
+      height: 7px;
+      top: 0;
+      bottom: 0;
+      right: -28px;
+      margin: auto;
+      background: url("../img/common/icon-arrow-quaternary.svg") no-repeat top left / 100% auto;
+      -webkit-filter: drop-shadow(3px 3px 6px rgba(0, 0, 0, 0.5));
+      filter: drop-shadow(3px 3px 6px rgba(0, 0, 0, 0.5));
+    }
+  }
+
+  &--more {
+    border: 1px solid vars.$secondary-color;
+    color: vars.$secondary-color;
+    padding: 24px 0;
+    font-size: 18px;
+    line-height: 1;
+    transition: all .2s linear;
+    cursor: pointer;
+
+    @media #{vars.$sp} {
+      width: 88%;
+      font-size: 15px;
+    }
+
+    &::after {
+      content: "";
+      position: absolute;
+      width: 60px;
+      height: 7px;
+      top: 0;
+      bottom: 0;
+      right: -28px;
+      margin: auto;
+      background: url("../img/common/icon-arrow-more.svg") no-repeat top left / 100% auto;
+      -webkit-filter: drop-shadow(3px 3px 6px rgba(0, 0, 0, 0.5));
+      filter: drop-shadow(3px 3px 6px rgba(0, 0, 0, 0.5));
+    }
+
+    &:hover {
+      background-color: vars.$secondary-color;
+      color: #fff;
+      opacity: 1;
+      &::after {
+        right: -32px;
+      }
+    }
+  }
+
+  &--to-list {
+    width: fit-content;
+    position: relative;
+    font-size: 16px;
+    line-height: calc(28 / 16);
+    font-weight: bold;
+    display: inline-block;
+    padding-right: 44px;
+    transition: all .2s linear;
+
+    @media #{vars.$sp} {
+      font-size: 15px;
+      line-height: calc(27 / 15);
+    }
+
+    &::after {
+      content: "";
+      position: absolute;
+      width: 28px;
+      height: 28px;
+      right: 0;
+      top: 0;
+      mask-position: top left;
+      mask-repeat: no-repeat;
+      mask-size: contain;
+      mask-image: url("../img/common/icon-to-list.svg");
+      background: #000;
+      opacity: 1;
+      transition: all .2s linear;
+    }
+
+    &:hover {
+      color: vars.$quaternary-color;
+      opacity: 1;
+      &::after {
+        opacity: 1;
+        background: vars.$quaternary-color;
+      }
+    }
+  }
+
+  &--to-document {
+    display: inline-block;
+    position: relative;
+    font-size: 18px;
+    padding: 19px 0;
+
+    @media #{vars.$sp} {
+      padding: calc(32 / 780 * 100vw) 0;
+      width: 88%;
+      font-size: 15px;
+      line-height: calc(27 / 15);
+    }
+
+  }
+
+  &--to-service-document {
+    display: inline-block;
+    position: relative;
+    font-size: 18px;
+    padding: 19px 0;
+
+    @media #{vars.$sp} {
+      padding: calc(32 / 780 * 100vw) 0;
+      width: 88%;
+      font-size: 15px;
+      line-height: calc(27 / 15);
+    }
+  }
+
+  &--to-contact {
+    display: inline-block;
+    position: relative;
+    font-size: 18px;
+    background-color: vars.$quaternary-color;
+    border: 1px solid vars.$quaternary-color;
+    color: #fff;
+    padding: 24px 0;
+    transition: all .2s linear;
+
+    @media #{vars.$sp} {
+      width: 88%;
+      font-size: 15px;
+      line-height: calc(27 / 15);
+    }
+
+    &:hover {
+      background-color: #fff;
+      color: vars.$quaternary-color;
+      opacity: 1;
+      &::after {
+        right: -32px;
+      }
+    }
+  }
+
+  &--to-top {
+    display: inline-block;
+    position: relative;
+    font-size: 18px;
+    font-weight: bold;
+    padding: 24px 0;
+
+    @media #{vars.$sp} {
+      padding: 16px 0;
+      width: 88%;
+      font-size: 15px;
+      line-height: calc(27 / 15);
+    }
+
+  }
+}
+
+
+/*矢印が右に移動して背景がつく*/
+
+.btnarrow5 {
+  /*矢印の基点とするためrelativeを指定*/
+  position: relative;
+  /*ボタンの形状*/
+  border: 1px solid #555;
+  padding: 8px 30px;
+  display: inline-block;
+  text-align: center;
+  text-decoration: none;
+  color: #333;
+  outline: none;
+  /*アニメーションの指定*/
+  transition: all .2s linear;
+}
+
+.btnarrow5:hover {
+  background: #333;
+  color: #fff;
+}
+
+/*矢印と下線の形状*/
+.btnarrow5::before {
+  content: "";
+  /*絶対配置で下線の位置を決める*/
+  position: absolute;
+  top: 50%;
+  right: -26px;
+  /*下線の形状*/
+  width: 40px;
+  height: 1px;
+  background: #333;
+  /*アニメーションの指定*/
+  transition: all .2s linear;
+}
+
+.btnarrow5::after {
+  content: "";
+  /*絶対配置で矢印の位置を決める*/
+  position: absolute;
+  top: 20%;
+  right: -21px;
+  /*矢印の形状*/
+  width: 1px;
+  height: 12px;
+  background: #333;
+  transform: skewX(45deg);
+  /*アニメーションの指定*/
+  transition: all .2s linear;
+}
+
+/*hoverした際の移動*/
+.btnarrow5:hover::before {
+  right: -30px;
+}
+
+.btnarrow5:hover::after {
+  right: -25px;
+}

@@ -1,0 +1,125 @@
+{% extends "layout/default.njk" %}
+
+{# Custom SEO tags, leave blank to apply the default values #}
+{% set title = "" %}
+{% set description = "" %}
+{% set keywords = "" %}
+
+{# Page settings and also body class #}
+{% set page = "" %}
+
+{# Custom tags before </head> #}
+{% block customHead %}
+{% endblock %}
+
+{# Custom relative path #}
+{% set path = "." %}
+
+{# Custom tags before </body> #}
+{% block customJs %}
+{% endblock %}
+
+{# Main content #}
+{% block content %}
+
+<main>
+    {% include 'partial/fix-bnr.njk' %}
+
+    <!-- hero -->
+    <section id="reasons-hero" class="reasons-hero">
+        <div class="reasons-hero__bg fadein-up-zoom02"></div>
+        <div class="container">
+            <h1 class="ttl-secondary ttl-secondary--al reasons-hero__ttl">
+                <em class="fadein-txt-w2">REASONS</em>
+                <span class="fadein-line2"><i class="fadein-txt-w2">選ばれる理由</i></span>
+            </h1>
+            <p class="reasons-hero__txt fadein-txt-w2">オンワードコーポレートデザインは<br>
+                アパレルメーカーならではのデザイン・提案力と<br class="pc-only">
+                確かな品質を担保する管理・フォロー体制で<br class="pc-only">選ばれています</p>
+        </div>
+    </section>
+
+    <section id="reasons" class="reasons container">
+        <ul class="reasons__list">
+            <li class="reasons__item flex">
+                <div class="reasons__wrap">
+                    <div class="reasons__heading-block flex">
+                        <div class="reasons__num">01</div>
+                        <p class="reasons__heading">アパレルメーカーならではの<br class="pc-only">豊富なデザイン・パターン</p>
+                    </div>
+                    <div class="reasons__desc">総合アパレル企業のノウハウを生かし、素材、パターン、デザインなどあらゆる視点からお客様の求めるデザインを形にします。
+                        社内のデザイナー・パターンナーが、迅速にご要望を反映し、お客様の求める完全オリジナルのデザインをご提案することができます。</div>
+                </div>
+                <div class="reasons__img bgextend bgRLextendTrigger">
+                    <img class="bgappearTrigger" src="{% if path %}{{ path }}{% endif %}./assets/img/common/img-to-reasons01.webp" alt="">
+                </div>
+                
+            </li>
+            <li class="reasons__item flex reverse">
+                <div class="reasons__wrap reverse__item">
+                    <div class="reasons__heading-block flex">
+                        <div class="reasons__num">02</div>
+                        <p class="reasons__heading">品質管理・<br>アフターフォロー体制</p>
+                    </div>
+                    <div class="reasons__desc">オンワードの厳しい品質基準を設けながらも、社内一気通貫で行う高い生産力と品質管理体制でご要望の品質・納期を実現いたします。
+                        在庫管理・運用・クリーニング・再発注など、納品後もしっかりとサポートもします。<br>レンタルも可能なのでぜひお問い合わせください。</div>
+                </div>
+                <div class="reasons__img bgextend bgRLextendTrigger reverse__item">
+                    <img class="bgappearTrigger" src="{% if path %}{{ path }}{% endif %}./assets/img/common/img-to-reasons02.webp" alt="">
+                </div>
+                
+            </li>
+            <li class="reasons__item flex">
+                <div class="reasons__wrap">
+                    <div class="reasons__heading-block flex">
+                        <div class="reasons__num">03</div>
+                        <p class="reasons__heading">オンワードグループの<br class="pc-only">ノウハウ・情報網を生かした<br class="pc-only">コンサルティング力</p>
+                    </div>
+                    <div class="reasons__desc">単なるユニフォームの提供だけでなく、オンワードグループのノウハウ・情報網を生かし、コンサルティングによって課題解決につながるユニフォームをご提供いたします。</div>
+                </div>
+                <div class="reasons__img bgextend bgRLextendTrigger">
+                    <img class="bgappearTrigger" src="{% if path %}{{ path }}{% endif %}./assets/img/common/img-to-reasons03.webp" alt="">
+                </div>
+                
+            </li>
+        </ul>
+        <div class="reasons__btn">
+            <a class="btn btn--more" href="https://smart.onward-cd.co.jp/contact_c">詳しくはこちら</a>
+        </div>
+    </section>
+
+    <!-- 実績企業 -->
+    <section id="our-client" class="our-client our-client--wide">
+        <h2 class="our-client__ttl fadein-txt-w">規模・業界問わず<br class="sp-only">多くの企業様に選ばれています</h2>
+        <div class="our-client__lead fadein-txt-w">
+            <p>実績企業<br class="sp-only"><span><b>1,600</b>社</span>以上</p>
+            <div class="our-client__remarks">※2024年現在</div>
+        </div>
+        <ul class="our-client__list flex">
+            <li class="bgextend bgRLextendTrigger"><img class="bgappearTrigger" src="https://placehold.jp/200x74.png" alt="">
+            <li class="bgextend bgRLextendTrigger"><img class="bgappearTrigger" src="https://placehold.jp/200x74.png" alt="">
+            <li class="bgextend bgRLextendTrigger"><img class="bgappearTrigger" src="https://placehold.jp/200x74.png" alt="">
+            <li class="bgextend bgRLextendTrigger"><img class="bgappearTrigger" src="https://placehold.jp/200x74.png" alt="">
+            <li class="bgextend bgRLextendTrigger"><img class="bgappearTrigger" src="https://placehold.jp/200x74.png" alt="">
+            <li class="bgextend bgRLextendTrigger"><img class="bgappearTrigger" src="https://placehold.jp/200x74.png" alt="">
+            <li class="bgextend bgRLextendTrigger"><img class="bgappearTrigger" src="https://placehold.jp/200x74.png" alt="">
+            <li class="bgextend bgRLextendTrigger"><img class="bgappearTrigger" src="https://placehold.jp/200x74.png" alt="">
+            <li class="bgextend bgRLextendTrigger"><img class="bgappearTrigger" src="https://placehold.jp/200x74.png" alt="">
+        </ul>
+    </section>
+
+    <!-- 実績・事例 -->
+    {% include 'partial/work-case-pickup.njk' %}
+
+    <!-- 企業情報 -->
+    {% include 'partial/to-company.njk' %}
+
+    <!-- お問合せ -->
+    {% include 'partial/to-contact.njk' %}
+
+    <!-- サービス資料・お役立ち資料はこちら -->
+    {% include 'partial/to-service-document.njk' %}
+
+</main>
+
+{% endblock %}

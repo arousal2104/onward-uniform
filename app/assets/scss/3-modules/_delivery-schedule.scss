@@ -1,0 +1,25 @@
+@use "../1-tools/vars";
+.delivery-schedule {
+
+    +* {
+        margin-top: 160px;
+
+        @media #{vars.$sp} {
+            margin-top: calc(160 / 780 * 100vw);
+        }
+    }
+
+    &__txt {
+        font-size: 18px;
+        line-height: 2.5;
+    }
+
+    &__img {
+        display: block;
+        margin-top: 112px;
+
+        @media #{vars.$sp} {
+            margin-top: calc(112 / 780 * 100vw);
+        }
+    }
+}

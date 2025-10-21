@@ -1,0 +1,404 @@
+{% extends "layout/default.njk" %}
+
+{# Custom SEO tags, leave blank to apply the default values #}
+{% set title = "" %}
+{% set description = "" %}
+{% set keywords = "" %}
+
+{# Page settings and also body class #}
+{% set page = "" %}
+
+{# Custom tags before </head> #}
+{% block customHead %}
+{% endblock %}
+
+{# Custom tags before </body> #}
+{% block customJs %}
+{% endblock %}
+
+{# Main content #}
+{% block content %}
+
+<main>
+        {% include 'partial/fix-bnr.njk' %}
+    
+        <!-- hero -->
+        <section id="hero" class="hero">
+            <div class="hero__in flex">
+                <h1 class="hero__ttl fadein-txt-w2">
+                    <!-- <span class="f-strong cl-tertiary">“機能美”</span>を纏う、<br><span class="f-strong">オンワード</span>の<b class="f-strong02"><span class="cl-secondary">技</span>。</b> -->
+                    オンワード<br>コーポレートデザインが<span class="f-strong cl-tertiary">創る</span><br><span class="f-strong">新たな機能</span><b class="f-strong02"><span class="cl-secondary">美</span>。</b>
+                </h1>
+    
+                <div class="hero__bg flex fadein-up-zoom02">
+                    <div class="hero__bg-item flex">
+                        <ul class="flex slider-loop__list" id="slider-hero-left">
+                            <li><img src="{% if path %}{{ path }}{% endif %}./assets/img/common/img05.webp" alt=""></li>
+                            <li><img src="{% if path %}{{ path }}{% endif %}./assets/img/common/img07.webp" alt=""></li>
+                            <li><img src="{% if path %}{{ path }}{% endif %}./assets/img/common/img01.webp" alt=""></li>
+                            <!-- <li><img src="{% if path %}{{ path }}{% endif %}./assets/img/top/img-hero04.webp" alt=""></li> -->
+                        </ul>
+                    </div>
+                    <div class="hero__bg-item flex">
+                        <ul class="flex slider-loop__list" id="slider-hero-right">
+                            <li><img src="{% if path %}{{ path }}{% endif %}./assets/img/common/img04.webp" alt=""></li>
+                            <li><img src="{% if path %}{{ path }}{% endif %}./assets/img/common/img10.webp" alt=""></li>
+                            <li><img src="{% if path %}{{ path }}{% endif %}./assets/img/common/img08.webp" alt=""></li>
+                            <!-- <li><img src="{% if path %}{{ path }}{% endif %}./assets/img/top/img-hero08.webp" alt=""></li> -->
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+    
+
+
+    <!-- 実績企業 -->
+    <section id="our-client" class="our-client">
+        <h2 class="our-client__ttl fadein-txt-w">規模・業界問わず<br class="sp-only">多くの企業様に選ばれています</h2>
+        <div class="our-client__lead fadein-txt-w">
+            <p>実績企業<br class="sp-only"><span><b>1,600</b>社</span>以上</p>
+            <div class="our-client__remarks">※2024年現在</div>
+        </div>
+        <ul class="our-client__list flex">
+            <li><img src="https://placehold.jp/200x74.png" alt="">
+            <li><img src="https://placehold.jp/200x74.png" alt="">
+            <li><img src="https://placehold.jp/200x74.png" alt="">
+            <li><img src="https://placehold.jp/200x74.png" alt="">
+            <li><img src="https://placehold.jp/200x74.png" alt="">
+            <li><img src="https://placehold.jp/200x74.png" alt="">
+            <li><img src="https://placehold.jp/200x74.png" alt="">
+            <li><img src="https://placehold.jp/200x74.png" alt="">
+            <li><img src="https://placehold.jp/200x74.png" alt="">
+        </ul>
+    </section>
+
+
+    <!-- オリジナルユニフォーム一覧 -->
+    <section id="original-uniform" class="original-uniform container">
+        <h2 class="ttl-secondary ttl-secondary--al original-uniform__ttl">
+            <em class="fadein-txt-w">ORIGINAL<br>UNIFORM</em>
+            <span class="fadein-line"><i class="fadein-txt-w">あらゆる職種向けの<br>オリジナルユニフォームを<br>お作りいたします</i></span>
+        </h2>
+        <div class="original-uniform__block">
+            <div class="original-uniform__item flex">
+                <div class="original-uniform__wrap">
+                    <h3 class="original-uniform__heading">ファッション系<br class="sp-only">ユニフォーム</h3>
+                    <div class="original-uniform__heading--industry">業種例</div>
+                    <ul class="original-uniform__industry-list">
+                        <li class="original-uniform__industry-item">
+                            <span>化粧品</span>
+                            <span>宝飾</span>
+                        </li>
+                        <li class="original-uniform__industry-item">
+                            <span>ショールーム</span>
+                            <span>インフォメーション</span>
+                        </li>
+                        <li class="original-uniform__industry-item">
+                            <span>ラグジュアリーブランド</span>
+                        </li>
+                    </ul>
+                    <div class="original-uniform__btn">
+                        <a href="/office/">VIEW MORE</a>
+                    </div>
+                </div>
+                <div class="original-uniform__img bgextend color01 bgRLextendTrigger">
+                    <img class="bgappearTrigger" src="{% if path %}{{ path }}{% endif %}./assets/img/common/img06.webp" alt="">
+                </div>
+            </div>
+            <div class="original-uniform__item flex reverse">
+                <div class="original-uniform__wrap reverse__item">
+                    <h3 class="original-uniform__heading">オフィス<br class="sp-only">ユニフォーム</h3>
+                    <div class="original-uniform__heading--industry">業種例</div>
+                    <ul class="original-uniform__industry-list">
+                        <li class="original-uniform__industry-item">
+                            <span>金融</span>
+                            <span>JA</span>
+                            <span>病院事務</span>
+                        </li>
+                        <li class="original-uniform__industry-item">
+                            <span>小売店制服</span>
+                            <span>旅行代理店</span>
+                        </li>
+                    </ul>
+                    <div class="original-uniform__btn">
+                        <a href="/office/">VIEW MORE</a>
+                    </div>
+                </div>
+                <div class="original-uniform__img reverse__item bgextend color01 bgRLextendTrigger">
+                    <img class="bgappearTrigger" src="{% if path %}{{ path }}{% endif %}./assets/img/common/img03.webp" alt="">
+                </div>
+            </div>
+            <div class="original-uniform__item flex">
+                <div class="original-uniform__wrap">
+                    <h3 class="original-uniform__heading">外食・販売<br class="sp-only">ユニフォーム</h3>
+                    <div class="original-uniform__heading--industry">業種例</div>
+                    <ul class="original-uniform__industry-list">
+                        <li class="original-uniform__industry-item">
+                            <span>外食</span>
+                            <span>食品販売</span>
+                            <span>コンビニ</span>
+                        </li>
+                    </ul>
+                    <div class="original-uniform__btn">
+                        <a href="/service/">VIEW MORE</a>
+                    </div>
+                </div>
+                <div class="original-uniform__img bgextend color02 bgRLextendTrigger">
+                    <img class="bgappearTrigger" src="{% if path %}{{ path }}{% endif %}./assets/img/common/img11.webp" alt="">
+                </div>
+            </div>
+            <div class="original-uniform__item flex reverse">
+                <div class="original-uniform__wrap reverse__item">
+                    <h3 class="original-uniform__heading">接客ユニフォーム</h3>
+                    <div class="original-uniform__heading--industry">業種例</div>
+                    <ul class="original-uniform__industry-list">
+                        <li class="original-uniform__industry-item">
+                            <span>宅配</span>
+                            <span>レンタカー</span>
+                            <span>ホテル</span>
+                            <span>アミューズメント</span>
+                        </li>
+                        <li class="original-uniform__industry-item">
+                            <span>空輸</span>
+                            <span>運輸業界</span>
+                            <span>清掃業</span>
+                        </li>
+                    </ul>
+                    <div class="original-uniform__btn">
+                        <a href="/service/">VIEW MORE</a>
+                    </div>
+                </div>
+                <div class="original-uniform__img reverse__item bgextend color02 bgRLextendTrigger">
+                    <img class="bgappearTrigger" src="{% if path %}{{ path }}{% endif %}./assets/img/common/img12.webp" alt="">
+                </div>
+            </div>
+            <div class="original-uniform__item flex">
+                <div class="original-uniform__wrap">
+                    <h3 class="original-uniform__heading">工場内作業服</h3>
+                    <div class="original-uniform__heading--industry">業種例</div>
+                    <ul class="original-uniform__industry-list">
+                        <li class="original-uniform__industry-item">
+                            <span>製造業</span>
+                            <span>電気</span>
+                            <span>電機</span>
+                        </li>
+                        <li class="original-uniform__industry-item">
+                            <span>電子部品</span>
+                            <span>化学</span>
+                            <span>医薬品</span>
+                        </li>
+                    </ul>
+                    <div class="original-uniform__btn">
+                        <a href="/work/">VIEW MORE</a>
+                    </div>
+                </div>
+                <div class="original-uniform__img bgextend color03 bgRLextendTrigger">
+                    <img class="bgappearTrigger" src="{% if path %}{{ path }}{% endif %}./assets/img/common/img09.webp" alt="">
+                </div>
+            </div>
+            <div class="original-uniform__item flex reverse">
+                <div class="original-uniform__wrap reverse__item">
+                    <h3 class="original-uniform__heading">建設・運送・インフラ<br class="sp-only">作業服</h3>
+                    <div class="original-uniform__heading--industry">業種例</div>
+                    <ul class="original-uniform__industry-list">
+                        <li class="original-uniform__industry-item">
+                            <span>建設業（プラント）</span>
+                            <span>陸運</span>
+                            <span>海運</span>
+                        </li>
+                        <li class="original-uniform__industry-item">
+                            <span>航空</span>
+                            <span>電力</span>
+                            <span>石油</span>
+                            <span>ガス</span>
+                            <span>鉱業</span>
+                            <span>警備</span>
+                            <span>重工業</span>
+                        </li>
+                    </ul>
+                    <div class="original-uniform__btn">
+                        <a href="/work/">VIEW MORE</a>
+                    </div>
+                </div>
+                <div class="original-uniform__img reverse__item bgextend color03 bgRLextendTrigger">
+                    <img class="bgappearTrigger" src="{% if path %}{{ path }}{% endif %}./assets/img/common/img02.webp" alt="">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- オンワードコーポレートデザインの「オリジナルユニフォーム」の特長 -->
+    <section id="point" class="point container">
+        <h2 class="ttl-secondary ttl-secondary--al point__ttl">
+            <em class="fadein-txt-w">POINT</em>
+            <span class="fadein-line"><i class="fadein-txt-w">オンワードコーポレートデザインの<br>「オリジナルユニフォーム」の特長</i></span>
+        </h2>
+        <div class="point__txt">
+            デザイン・機能・耐久に優れた完全オリジナルのユニフォームです。<br>企業のさまざまな課題を解決する一着をご提供いたします。
+        </div>
+        <div class="point__block">
+            <div class="point__item flex">
+                <div class="point__img"><img src="{% if path %}{{ path }}{% endif %}./assets/img/top/img-top-point01.webp" alt=""></div>
+                <div class="point__wrap">
+                    <h3 class="point__heading">アパレルメーカーだからこそ<br>できる高いデザイン性</h3>
+                    <p class="point__txt">
+                        社内にデザイナーとパタンナーが在籍しているため、迅速にご要望を反映し、お客様にアジャストできる完全オリジナルのデザインをご提案します。<br>また、外部のブランド・デザイナー・クリエイターとのコラボも可能です。
+                    </p>
+                </div>
+            </div>
+            <div class="point__item flex reverse">
+                <div class="point__img reverse__item"><img src="{% if path %}{{ path }}{% endif %}./assets/img/top/img-top-point02.webp" alt=""></div>
+                <div class="point__wrap reverse__item">
+                    <h3 class="point__heading">課題解決のための<br>コンサルティング</h3>
+                    <p class="point__txt">
+                        お客様ごとに専属チームを設け、現状のユニフォームの課題点を分析し、解決のためのご提案をいたします。<br><br>業務課題だけでなく、ブランディングやリクルートにおける課題解決もご提案いたしまます。
+                    </p>
+                </div>
+            </div>
+            <div class="point__item flex">
+                <div class="point__img"><img src="{% if path %}{{ path }}{% endif %}./assets/img/top/img-top-point03.webp" alt=""></div>
+                <div class="point__wrap">
+                    <h3 class="point__heading">さまざまな業務シーンに<br>対応した高機能・高耐久性</h3>
+                    <p class="point__txt">
+                        ストレッチ性や吸汗速乾、通気性、保温性といった機能性の他にも、洗濯耐久性や素材の高耐久性を実現。<br><br>さまざまなシーンにおいて快適な業務をサポートいたします。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 選ばれる理由 -->
+    {% include 'partial/to-reasons.njk' %}
+
+    <!-- 企業情報 -->
+    {% include 'partial/to-company.njk' %}
+
+    <!-- お役立ち資料 -->
+    {% include 'partial/to-document.njk' %}
+
+
+
+    <!-- お役立ちコラム -->
+    <section id="column" class="column container">
+        <h2 class="ttl-secondary ttl-secondary--al column__ttl">
+            <em class="fadein-txt-w">COLUMN</em>
+            <span class="fadein-line"><i class="fadein-txt-w">お役立ちコラム</i></span>
+        </h2>
+        <ul class="column__list flex">
+            <li class="column__item">
+                <a href="#">
+                    <div class="column__thumb"><img src="https://placehold.jp/576x384.png" alt=""></div>
+                    <span class="column__category">カテゴリ名</span>
+                    <h3 class="column__heading">お知らせタイトルが入ります。お知らせタイトルが入ります。お知らせタイトルが入ります。お知らせタイトルが入ります。お知らせタイトルが入ります。
+                    </h3>
+                    <span class="column__day">2023.11.23</span>
+                </a>
+            </li>
+            <li class="column__item">
+                <a href="#">
+                    <div class="column__thumb"><img src="https://placehold.jp/576x384.png" alt=""></div>
+                    <span class="column__category">カテゴリ名</span>
+                    <h3 class="column__heading">お知らせタイトルが入ります。</h3>
+                    <span class="column__day">2023.11.23</span>
+                </a>
+            </li>
+            <li class="column__item">
+                <a href="#">
+                    <div class="column__thumb"><img src="https://placehold.jp/576x384.png" alt=""></div>
+                    <span class="column__category">カテゴリ名</span>
+                    <h3 class="column__heading">お知らせタイトルが入ります。</h3>
+                    <span class="column__day">2023.11.23</span>
+                </a>
+            </li>
+            <li class="column__item">
+                <a href="#">
+                    <div class="column__thumb"><img src="https://placehold.jp/576x384.png" alt=""></div>
+                    <span class="column__category">カテゴリ名</span>
+                    <h3 class="column__heading">お知らせタイトルが入ります。</h3>
+                    <span class="column__day">2023.11.23</span>
+                </a>
+            </li>
+            <li class="column__item">
+                <a href="#">
+                    <div class="column__thumb"><img src="https://placehold.jp/576x384.png" alt=""></div>
+                    <span class="column__category">カテゴリ名</span>
+                    <h3 class="column__heading">お知らせタイトルが入ります。</h3>
+                    <span class="column__day">2023.11.23</span>
+                </a>
+            </li>
+            <li class="column__item">
+                <a href="#">
+                    <div class="column__thumb"><img src="https://placehold.jp/576x384.png" alt=""></div>
+                    <span class="column__category">カテゴリ名</span>
+                    <h3 class="column__heading">お知らせタイトルが入ります。</h3>
+                    <span class="column__day">2023.11.23</span>
+                </a>
+            </li>
+        </ul>
+        <div class="column__btn">
+            <a class="btn btn--to-list" href="">お役立ちコラム一覧を見る</a>
+        </div>
+    </section>
+
+    <!-- お知らせ -->
+    <section id="news" class="news container">
+        <h2 class="ttl-secondary ttl-secondary--al news__ttl">
+            <em class="fadein-txt-w">NEWS</em>
+            <span class="fadein-line"><i class="fadein-txt-w">お知らせ</i></span>
+        </h2>
+        <ul class="news__list">
+            <li class="news__item">
+                <a href="/news-detail/">
+                    <span class="news__day">2023.11.23</span>
+                    <span class="news__category">カテゴリ名</span>
+                    <h3 class="news__heading">お知らせタイトルが入ります。</h3>
+                </a>
+            </li>
+            <li class="news__item">
+                <a href="/news-detail/">
+                    <span class="news__day">2023.11.23</span>
+                    <span class="news__category">カテゴリ名</span>
+                    <h3 class="news__heading">
+                        お知らせタイトルが入ります。お知らせタイトルが入ります。お知らせタイトルが入ります。お知らせタイトルが入ります。お知らせタイトルが入ります。お知らせタイトルが入ります。お知らせタイトルが入ります。
+                    </h3>
+                </a>
+            </li>
+            <li class="news__item">
+                <a href="/news-detail/">
+                    <span class="news__day">2023.11.23</span>
+                    <span class="news__category">カテゴリ名</span>
+                    <h3 class="news__heading">お知らせタイトルが入ります。</h3>
+                </a>
+            </li>
+            <li class="news__item">
+                <a href="/news-detail/">
+                    <span class="news__day">2023.11.23</span>
+                    <span class="news__category">カテゴリ名</span>
+                    <h3 class="news__heading">
+                        お知らせタイトルが入ります。お知らせタイトルが入ります。お知らせタイトルが入ります。お知らせタイトルが入ります。お知らせタイトルが入ります。お知らせタイトルが入ります。お知らせタイトルが入ります。
+                    </h3>
+                </a>
+            </li>
+            <li class="news__item">
+                <a href="/news-detail/">
+                    <span class="news__day">2023.11.23</span>
+                    <span class="news__category">カテゴリ名</span>
+                    <h3 class="news__heading">お知らせタイトルが入ります。</h3>
+                </a>
+            </li>
+
+        </ul>
+        <div class="news__btn">
+            <a class="btn btn--to-list" href="/news/">お知らせ一覧を見る</a>
+        </div>
+    </section>
+
+    <!-- お問合せ -->
+    {% include 'partial/to-contact.njk' %}
+
+    <!-- サービス資料・お役立ち資料はこちら -->
+    {% include 'partial/to-service-document.njk' %}
+
+</main>
+
+{% endblock %}

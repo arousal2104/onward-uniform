@@ -1,0 +1,22 @@
+@use "../1-tools/vars";
+.slider-loop {
+    &__list {
+
+        li {
+            margin: 0 0 16px 0;
+            border-radius: 2px;
+            overflow: hidden;
+            @media #{vars.$sp} {
+                margin: 0 16px 0 0;
+            }
+        }
+
+        &.flex {
+            flex-flow: column;
+
+            @media #{vars.$sp} {
+                flex-flow: row;
+            }
+        }
+    }
+}

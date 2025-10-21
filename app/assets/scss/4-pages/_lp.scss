@@ -1,0 +1,149 @@
+@use "../1-tools/vars";
+.lp-hero {
+    position: relative;
+    height: calc(863 / 1960 * 100vw);
+
+    @media #{vars.$sp} {
+        height: calc(863 / 780 * 100vw);
+    }
+
+    &__bg {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        z-index: 10;
+
+        &--01 {
+            background: url("../img/lp/bg-hero-lp01.webp") no-repeat top center / cover;
+
+            @media #{vars.$sp} {
+                background: url("../img/lp/bg-hero-lp01-sp.webp") no-repeat top right / 100% auto;
+            }
+        }
+
+        &--02 {
+            background: url("../img/lp/bg-hero-lp02.webp") no-repeat top center / cover;
+
+            @media #{vars.$sp} {
+                background: url("../img/lp/bg-hero-lp02-sp.webp") no-repeat top right / 100% auto;
+            }
+        }
+
+        &--03 {
+            background: url("../img/lp/bg-hero-lp03.webp") no-repeat top center / cover;
+
+            @media #{vars.$sp} {
+                background: url("../img/lp/bg-hero-lp03-sp.webp") no-repeat top right / 100% auto;
+            }
+        }
+
+        &::before {
+            content: "";
+            position: absolute;
+            width: calc(96 / 1960 * 100vw);
+            height: 100%;
+            background-color: vars.$primary-color;
+            top: 0;
+            left: 0;
+            z-index: 20;
+
+            @media #{vars.$sp} {
+                width: calc(32 / 780 * 100vw);
+            }
+        }
+    }
+
+    &__in {
+        position: relative;
+        z-index: 30;
+        margin: 0 calc(80 / 1960 * 100vw) 0 calc(332 / 1960 * 100vw);
+
+        @media #{vars.$sp} {
+            margin: 0 auto;
+        }
+    }
+
+    &__ttl {
+        margin: calc(254 / 1960 * 100vw) 0 auto;
+        font-family: vars.$ff-YuMincho;
+        font-size: calc(31 / 1960 * 100vw);
+        line-height: calc(80 / 1960 * 100vw);
+        letter-spacing: 0.071em;
+
+        @media #{vars.$sp} {
+            margin: calc(360 / 780 * 100vw) 0 auto;
+            font-size: calc(32 / 780 * 100vw);
+            line-height: calc(80 / 780 * 100vw);
+            font-weight: 700;
+        }
+
+        >em {
+            font-family: vars.$ff-TNR;
+            font-style: normal;
+            font-size: 37px;
+            line-height: calc(71 / 37);
+            letter-spacing: 0.1em;
+            display: block;
+            @media #{vars.$sp} {
+                font-size: calc(44 / 780 * 100vw);
+            }
+
+            +* {
+                margin-top: 16px;
+
+                @media #{vars.$sp} {
+                    margin-top: calc(16 / 780 * 100vw);
+                }
+            }
+        }
+
+        span {
+            display: inline-block;
+
+            &.f-strong {
+                font-size: calc(43 / 1960 * 100vw);
+
+                @media #{vars.$sp} {
+                    font-size: calc(32 / 780 * 100vw);
+                }
+            }
+
+            &.cl-primary {
+                color: vars.$primary-color;
+                @media #{vars.$sp} {
+                    color: #0542a5;
+                }
+            }
+
+            &.cl-secondary {
+                color: vars.$secondary-color;
+                @media #{vars.$sp} {
+                    color: #0b6674;
+                }
+                &--light {
+                    color: #147e8e;
+                    @media #{vars.$sp} {
+                        color: #0b6674;
+                    }
+                }
+            }
+
+            &.cl-tertiary {
+                color: vars.$tertiary-color;
+                @media #{vars.$sp} {
+                    color: #0542a5;
+                }
+            }
+        }
+    }
+}
+
+.ad-work {
+    .lp-hero__ttl {
+        @media #{vars.$sp} {
+            margin: calc(538 / 780 * 100vw) 0 auto;
+        }
+    }
+}

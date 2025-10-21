@@ -1,0 +1,74 @@
+{% extends "layout/default.njk" %}
+
+{# Custom SEO tags, leave blank to apply the default values #}
+{% set title = "" %}
+{% set description = "" %}
+{% set keywords = "" %}
+
+{# Page settings and also body class #}
+{% set page = "" %}
+
+{# Custom tags before </head> #}
+{% block customHead %}
+{% endblock %}
+
+{# Custom relative path #}
+{% set path = "." %}
+
+{# Custom tags before </body> #}
+{% block customJs %}
+{% endblock %}
+
+{# Main content #}
+{% block content %}
+
+<main>
+
+    <!-- 実績・事例 -->
+    <section id="news-detail" class="news-detail">
+        <div class="container flex">
+
+            <article class="news-detail__article">
+
+                <div class="news-detail__article__heading">
+                    <span class="news-detail__article__day">2023.11.23</span>
+                    <h1 class="news-detail__article__ttl flex">お知らせタイトルが入ります。お知らせタイトルが入ります。お知らせタイトルが入ります。お知らせタイトルが入ります。</h1>
+                    <div class="news-detail__article__sns">
+                        <div class="news-detail__article__sns-list">
+                            <a class="news-detail__article__sns-box" href=""><img src="{% if path %}{{ path }}{% endif %}./assets/img/common/sns-icon01.svg" alt=""></a>
+                            <a class="news-detail__article__sns-box" href=""><img src="{% if path %}{{ path }}{% endif %}./assets/img/common/sns-icon02.svg" alt=""></a>
+                            <a class="news-detail__article__sns-box" href=""><img src="{% if path %}{{ path }}{% endif %}./assets/img/common/sns-icon03.svg" alt=""></a>
+                        </div>
+                    </div>
+                    <p class="news-detail__article__txt">リード文が入ります。リード文が入ります。リード文が入ります。リード文が入ります。リード文が入ります。リード文が入ります。リード文が入ります。リード文が入ります。リード文が入ります。リード文が入ります。リード文が入ります。リード文が入ります。リード文が入ります。リード文が入ります。リード文が入ります。リード文が入ります。リード文が入ります。リード文が入ります。</p>
+                </div>
+
+
+                <div class="news-detail__article__body">
+                    <p>段落（本文）が入ります。段落（本文）が入ります。段落（本文）が入ります。段落（本文）が入ります。段落（本文）が入ります。段落（本文）が入ります。段落（本文）が入ります。段落（本文）が入ります。段落（本文）が入ります。段落（本文）が入ります。段落（本文）が入ります。段落（本文）が入ります。段落（本文）が入ります。段落（本文）が入ります。<br><br>段落（本文）が入ります。段落（本文）が入ります。段落（本文）が入ります。段落（本文）が入ります。段落（本文）が入ります。段落（本文）が入ります。段落（本文）が入ります。段落（本文）が入ります。段落（本文）が入ります。段落（本文）が入ります。段落（本文）が入ります。段落（本文）が入ります。段落（本文）が入ります。段落（本文）が入ります。段落（本文）が入ります。段落（本文）が入ります。段落（本文）が入ります。段落（本文）が入ります。</p>    
+                    <p>段落（本文）が入ります。段落（本文）が入ります。段落（本文）が入ります。段落（本文）が入ります。段落（本文）が入ります。段落（本文）が入ります。段落（本文）が入ります。段落（本文）が入ります。段落（本文）が入ります。段落（本文）が入ります。段落（本文）が入ります。段落（本文）が入ります。段落（本文）が入ります。段落（本文）が入ります。<br><br>段落（本文）が入ります。段落（本文）が入ります。段落（本文）が入ります。段落（本文）が入ります。段落（本文）が入ります。段落（本文）が入ります。段落（本文）が入ります。段落（本文）が入ります。段落（本文）が入ります。段落（本文）が入ります。段落（本文）が入ります。段落（本文）が入ります。段落（本文）が入ります。段落（本文）が入ります。段落（本文）が入ります。段落（本文）が入ります。段落（本文）が入ります。段落（本文）が入ります。</p>    
+                </div>
+
+                <div class="news-detail__pagenation flex">
+                    <div class="news-detail__pagenation__btn news-detail__pagenation__btn--prev">
+                        <a href="#">PREV</a>
+                    </div>
+
+                    <div class="news-detail__pagenation__btn news-detail__pagenation__btn--next">
+                        <a href="#">NEXT</a>
+                    </div>
+                </div>
+
+                <div class="news-detail__btn">
+                    <a class="btn btn--to-top btn--primary" href="../news/">お知らせ一覧へ戻る</a>
+                </div>
+                <div class="news-detail__btn">
+                    <a class="btn btn--to-top btn--tertiary" href="../">トップページへ戻る</a>
+                </div>
+            </article>
+        </div>
+    </section>
+
+</main>
+
+{% endblock %}

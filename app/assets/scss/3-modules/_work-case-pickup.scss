@@ -1,0 +1,119 @@
+@use "../1-tools/vars";
+.work-case-pickup {
+    &__ttl {
+        em {
+            line-height: calc(100 / 80);
+        }
+    }
+    +* {
+        margin-top: 160px;
+
+        @media #{vars.$sp} {
+          margin-top: calc(160 / 780 * 100vw);
+        }
+      }
+    
+      &__list {
+        width: 100%;
+        display: flex;
+        justify-content: flex-start;
+        gap: 40px 48px;
+    
+        @media #{vars.$sp} {
+          width: 100%;
+          margin: calc(80 / 780 * 100vw) auto 0;
+          justify-content: center;
+          align-items: baseline;
+          flex-flow: row wrap;
+          gap: 40px 10px; 
+        }
+    
+      }
+    
+      &__item {
+        width: calc(100% / 4 - 40px);
+    
+        @media #{vars.$sp} {
+          width: 100%;
+          // max-width: 320px;
+    
+          a {
+            display: flex;
+            flex-flow: column;
+          }
+        }
+      }
+    
+      &__thumb {
+        width: 100%;
+        aspect-ratio: 16 / 9;
+        margin-bottom: 24px;
+        text-align: center;
+        @media #{vars.$sp} {
+          width: 100%;
+          max-width: 340px;
+        }
+        img {
+          object-fit: contain;
+          height: 180px;
+          @media #{vars.$sp} {
+            height: 100%;
+          }
+        }
+        
+    
+        a {
+          width: 100%;
+          height: 100%;
+        }
+      }
+    
+      &__category {
+        display: inline-block;
+        font-size: 16px;
+        color: #A5A5A5;
+        padding-left: 16px;
+        position: relative;
+    
+        &::after {
+          content: "";
+          position: absolute;
+          width: 8px;
+          height: 2px;
+          background-color: #9EC9B9;
+          top: 0;
+          bottom: 0;
+          left: 0;
+          margin: auto;
+        }
+      }
+    
+      &__heading {
+        display: inline-block;
+        font-size: 18px;
+        font-weight: 600;
+        font-family: vars.$ff-YuMincho;
+        line-height: calc(26 / 18);
+        margin-top: 16px;
+        display: -webkit-box;
+        -webkit-box-orient: vertical;
+        -webkit-line-clamp: 2;
+        overflow: hidden;
+      }
+    
+      &__day {
+        display: inline-block;
+        margin-top: 16px;
+        font-size: 16px;
+        font-weight: 400;
+        display: -webkit-box;
+        -webkit-box-orient: vertical;
+        -webkit-line-clamp: 2;
+        overflow: hidden;
+      }
+    
+      &__btn {
+        margin-top: 56px;
+        text-align: right;
+      }
+}

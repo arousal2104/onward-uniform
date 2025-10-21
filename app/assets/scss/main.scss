@@ -1,0 +1,69 @@
+//  @use のみが入ります
+
+// 1 - Tools
+@use '1-tools/slick/slick';
+@use '1-tools/slick/slick-case-detail';
+@use '1-tools/aos/aos';
+@use '1-tools/scroll-hint/scroll-hint';
+@use '1-tools/vars';
+@use '1-tools/normalize';
+@use '1-tools/mixins';
+@use '1-tools/fade-txt';
+// @use '1-tools/colorbox';
+
+
+// 2 - Basics
+@use '2-basics/base';
+@use '2-basics/selection-colors';
+@use '2-basics/typography';
+@use '2-basics/utility';
+@use '2-basics/animation';
+
+
+// 3 - Modules
+@use '3-modules/header';
+@use '3-modules/footer';
+@use '3-modules/heading';
+@use '3-modules/breadcrumb';
+@use '3-modules/pagination';
+@use '3-modules/button';
+@use '3-modules/parts';
+@use '3-modules/section';
+@use '3-modules/form';
+@use '3-modules/single';
+@use '3-modules/taxonomy';
+@use '3-modules/archive';
+@use '3-modules/sitemap';
+// @use '3-modules/company';
+@use '3-modules/needs';
+@use '3-modules/our-solution';
+@use '3-modules/work-case-pickup';
+@use '3-modules/delivery-schedule';
+@use '3-modules/to-contact';
+@use '3-modules/to-service-document';
+@use '3-modules/to-document';
+@use '3-modules/to-company';
+@use '3-modules/to-reasons';
+@use '3-modules/slider-loop';
+@use '3-modules/aside';
+
+
+
+
+
+// 4 - pages
+@use '4-pages/case';
+@use '4-pages/case-detail';
+@use '4-pages/column';
+@use '4-pages/column-detail';
+@use '4-pages/common';
+@use '4-pages/company';
+@use '4-pages/contact';
+@use '4-pages/document';
+@use '4-pages/index';
+@use '4-pages/lp';
+@use '4-pages/news-detail';
+@use '4-pages/news-list';
+@use '4-pages/reasons';
+@use '4-pages/service-document';
+

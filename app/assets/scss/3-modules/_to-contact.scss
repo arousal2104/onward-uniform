@@ -1,0 +1,99 @@
+@use "../1-tools/vars";
+.to-contact {
+    border: 1px solid vars.$primary-color;
+    border-radius: 4px;
+    background: rgba(12, 81, 192, .06%);
+
+    @media #{vars.$sp} {
+        width: 82%;
+    }
+
+    +* {
+        @media #{vars.$sp} {
+            margin-top: calc(112 / 780 * 100vw) !important;
+        }
+    }
+    &.container {
+      padding: 94px;
+      @media #{vars.$sp} {
+        padding: calc(128 / 780 * 100vw) calc(64 / 780 * 100vw) !important;
+      }
+    }
+
+
+    &__lead {
+        margin-top: 32px;
+        font-size: 18px;
+        letter-spacing: 0.06em;
+        line-height: calc(45 / 18);
+        text-align: center;
+        @media #{vars.$sp} {
+            font-size: calc(32 / 780 * 100vw);
+            line-height: 2.2;
+        }
+    }
+
+    &__btn {
+        margin: 50px auto 0;
+        text-align: center;
+
+        @media #{vars.$sp} {
+             margin-top: calc(64 / 780 * 100vw);
+        }
+    }
+
+    &__tel {
+        display: flex;
+        flex-flow: column;
+        justify-content: center;
+        align-items: center;
+        margin: 40px auto 0;
+
+        em {
+            display: inline-block;
+            font-size: 56px;
+            letter-spacing: 0.087em;
+            line-height: 1;
+            font-family: vars.$ff-TNR;
+            padding-left: 44px;
+            position: relative;
+
+            @media #{vars.$sp} {
+                font-size: calc(58 / 780 * 100vw);
+                padding-left: calc(44 / 780 * 100vw);
+            }
+
+            &::before { 
+                content: "";
+                position: absolute;
+                width: 28px;
+                height: 36px;
+                top: 2px;
+                bottom: 0;
+                left: 0;
+                margin: auto;
+                background: url("../img/common/icon-tel.svg") no-repeat top left / 100% auto;
+
+                @media #{vars.$sp} {
+                    width: calc(28 / 780 * 100vw);
+                    height: calc(36 / 780 * 100vw);
+                }
+
+            }
+        }
+
+        span {
+            display: inline-block;
+            margin-top: 16px;
+            font-size: 16px;
+            line-height: 1;
+            letter-spacing: 0.06em;
+
+            @media #{vars.$sp} {
+                line-height: 1.8;
+                text-align: center;
+            }
+        }
+        
+    }
+}

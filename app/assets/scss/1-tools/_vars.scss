@@ -1,0 +1,43 @@
+// Breakpoint設定
+
+$sp: "all and (max-width : 768px)";
+//$sm: "all and (max-width : 840px)";
+//$md: "all and (max-width : 1000px)";
+//$lg: "all and (max-width : 1100px)";
+$tab: "all and (max-width : 860px)";
+//$xl: "all and (max-width : 1200px)";
+$pc: "all and (min-width: 769px)";
+$wide: "all and (min-width: 1441px)";
+
+
+$font-family: '游ゴシック', 'Yu Gothic', '游ゴシック体', 'YuGothic', 'ヒラギノ角ゴ Pro W3', 'Hiragino Kaku Gothic Pro', 'ＭＳ Ｐゴシック', 'MS PGothic', sans-serif;
+$ff-YuMincho: '游明朝体', 'Yu Mincho';
+$ff-TNR: 'Times New Roman';
+
+
+
+
+// カラー
+
+// 　背景
+$bg-color: #F0FAFF;
+
+
+
+$primary-color: #0d72ce;
+$secondary-color: #147E8E;
+$tertiary-color: #0C51C0;
+$quaternary-color: #1A4181;
+
+// テキストカラー
+$text-color: #1F1E1E;
+
+// コンテナー設定
+
+$container: 1296px;
+$container-full: 100%;
+
+// グリッド設定
+
+$gutter: 20px;
+$small-gutter: 10px;

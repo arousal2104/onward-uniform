@@ -1,0 +1,150 @@
+@use "../1-tools/vars";
+/*
+  ----------------
+  Footer
+  ----------------
+*/
+footer {
+  padding: 122px 0 80px;
+  background-color: rgba(12,81,192,.2);
+
+  @media #{vars.$sp} {
+    padding: calc(192 / 780 *100vw) 0;
+  }
+
+  .in {
+    // width: 1296px;
+    width: 1200px;
+    margin: auto;
+
+    @media #{vars.$sp} {
+      width: 100%;
+    }
+
+    &__logo {
+
+      @media #{vars.$sp} {
+        margin: 0 auto 56px;
+      }
+
+      &__img {
+        width: 221px;
+      }
+    }
+
+    &__nav {
+      display: flex;
+      flex-flow: row nowrap;
+
+      @media #{vars.$sp} {
+        flex-flow: row wrap;
+        justify-content: center;
+      }
+    }
+
+    &__box {
+
+      &:nth-of-type(1){
+        width: 226px;
+        @media #{vars.$sp} {
+          width: 260px;
+        }
+      }
+      &:nth-of-type(2){
+        width: 180px;
+        @media #{vars.$sp} {
+          width: 260px;
+        }
+      }
+      &:nth-of-type(3){
+        width: 168px;
+        @media #{vars.$sp} {
+          width: 260px;
+        }
+      }
+      +* {
+        margin-left: 32px;
+      }
+      @media #{vars.$sp} {
+        +*  {
+          margin: 24px 0 0 0;
+        }
+      }
+    }
+
+    &__list {
+      margin: 0 auto;
+      width: 100%;
+
+      @media #{vars.$sp} {
+        width: 82%;
+      }
+
+      +* {
+        margin: 0 0 0 48px;
+
+        @media #{vars.$sp} {
+          margin: 32px auto 0;
+        }
+      }
+
+      &--heading {
+        font-size: 16px;
+        font-weight: bold;
+        margin-bottom: 24px;
+      }
+
+      li {
+        white-space: nowrap;
+        &:nth-of-type(n+2) {
+          position: relative;
+          padding-left: 13px;
+          font-size: 15px;
+
+          &::before {
+            content: "";
+            position: absolute;
+            width: 7px;
+            height: 7px;
+            top: 0;
+            bottom: 0;
+            left: 0;
+            margin: auto;
+            background: url("../img/common/icon-arrow-footer.svg") no-repeat top left / 100% auto;
+          }
+
+          +* {
+            margin-top: 12px;
+          }
+        }
+      }
+    }
+
+    &__under {
+      margin: 132px auto 54px;
+      text-align: center;
+  
+      @media #{vars.$sp} {
+        margin: 72px auto 36px;
+      }
+    }
+  
+    &__under-link {
+      font-size: 14px;
+    }
+  
+    &__under-link-icon {
+      width: 12px;
+    }
+  }
+
+  .copyright {
+    font-family: vars.$ff-TNR;
+    margin: 0 auto;
+    font-size: 14px;
+    text-align: center;
+    small {
+      font-size: 12px;
+    }
+  }
+}

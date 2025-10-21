@@ -1,0 +1,189 @@
+@use "../1-tools/vars";
+.news-list-hero {
+  position: relative;
+  height: calc(612 / 1960 * 100vw);
+  padding: calc(188 / 1960 * 100vw) 0 0;
+
+  @media #{vars.$sp} {
+    height: calc(863 / 780 * 100vw);
+    padding: calc(536 / 780 * 100vw) 0 0;
+  }
+
+  &__bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 10;
+    background: url("../img/news-list/bg-hero-news-list.webp") no-repeat top center / cover;
+
+    @media #{vars.$sp} {
+      background: url("../img/news-list/bg-hero-news-list-sp.webp") no-repeat top right / 100% auto;
+    }
+  }
+
+  &__ttl {
+    position: relative;
+    z-index: 20;
+
+    em {
+      font-size: calc(50 / 1960 * 100vw);
+      line-height: 1;
+      margin-bottom: calc(12 / 1960 * 100vw);
+
+      @media #{vars.$sp} {
+        font-size: calc(80 / 780 * 100vw);
+        line-height: 1.4;
+        margin-bottom: calc(48 / 780 * 100vw);
+      }
+    }
+
+    span {
+      padding-top: calc(12 / 1960 * 100vw);
+      font-size: calc(32 / 1960 * 100vw);
+
+      @media #{vars.$sp} {
+        padding-top: calc(48 / 780 * 100vw);
+        font-size: calc(40 / 780 * 100vw);
+        line-height: 1.7;
+      }
+    }
+  }
+
+  &__txt {
+    margin-top: calc(24 / 1960 * 100vw);
+    font-family: vars.$ff-YuMincho;
+    font-size: calc(18 / 1960 * 100vw);
+    line-height: calc(45 / 18);
+    position: relative;
+    z-index: 20;
+
+    @media #{vars.$sp} {
+      margin-top: calc(120 / 780 * 100vw);
+      font-size: calc(36 / 780 * 100vw);
+      line-height: 2.2;
+    }
+  }
+
+}
+
+
+.news-list {
+  margin: 72px auto 160px;
+
+  @media #{vars.$sp} {
+    margin-top: calc(48 / 780 * 100vw);
+  }
+
+  +* {
+    margin-top: 160px;
+  }
+
+  &__list {
+    width: 100%;
+
+    +* {
+      margin-top: 72px;
+    }
+  }
+
+  &__item {
+    a {
+      display: block;
+      padding: 24px 0;
+      border-bottom: 1px solid #DDDDDD;
+      position: relative;
+
+      &::after {
+        content: "";
+        width: 100%;
+        height: 1px;
+        position: absolute;
+        bottom: -1px;
+        left: 0;
+        background: vars.$quaternary-color;
+        transition: all .3s;
+        transform: scale(0, 1);
+        transform-origin: left top;
+      }
+
+      &:hover {
+        color: vars.$quaternary-color;
+        opacity: 1;
+
+        &::after {
+          transform: scale(1, 1);
+        }
+      }
+    }
+  }
+
+
+  &__day {
+    display: inline-block;
+    margin: 16px 0;
+    font-size: 16px;
+    font-weight: 400;
+
+    +* {
+      margin-left: 16px;
+    }
+  }
+
+  &__category {
+    display: inline-block;
+    font-size: 16px;
+    color: vars.$secondary-color;
+    padding-left: 16px;
+    position: relative;
+
+    &::after {
+      content: "";
+      position: absolute;
+      width: 8px;
+      height: 2px;
+      background-color: vars.$secondary-color;
+      top: 0;
+      bottom: 0;
+      left: 0;
+      margin: auto;
+    }
+  }
+
+  &__heading {
+    display: block;
+    font-size: 18px;
+    font-weight: 600;
+    font-family: vars.$ff-YuMincho;
+    line-height: calc(30 / 16);
+    margin-top: 16px;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 3;
+    overflow: hidden;
+
+    @media #{vars.$sp} {
+      margin-top: 0;
+    }
+  }
+}
+
+// タブ用CSS
+
+#navigation {
+  position: relative;
+
+  & .current-item a {
+    color: vars.$primary-color;
+  }
+
+}
+
+#slide-line {
+  position: absolute;
+  bottom: 0;
+  height: 2px;
+  background: vars.$primary-color;
+  transition: all .3s ease;
+}

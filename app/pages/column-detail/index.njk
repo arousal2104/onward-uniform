@@ -1,0 +1,181 @@
+{% extends "layout/default.njk" %}
+
+{# Custom SEO tags, leave blank to apply the default values #}
+{% set title = "" %}
+{% set description = "" %}
+{% set keywords = "" %}
+
+{# Page settings and also body class #}
+{% set page = "" %}
+
+{# Custom tags before </head> #}
+{% block customHead %}
+{% endblock %}
+
+{# Custom relative path #}
+{% set path = "." %}
+
+{# Custom tags before </body> #}
+{% block customJs %}
+{% endblock %}
+
+{# Main content #}
+{% block content %}
+
+<main class="no-of">
+
+    <!-- 実績・事例 -->
+    <section id="column-detail" class="column-detail">
+        <div class="container flex">
+
+            <article class="column-detail__article">
+
+                <div class="column-detail__article__heading">
+                    <span class="column-detail__article__category"><a href="#">ワーキング</a></span>
+                    <h1 class="column-detail__article__ttl flex">記事タイトルが入ります。記事タイトルが入ります。（32文字で設定）</h1>
+                    <div class="column-detail__img sp-only">
+                        <img src="https://placehold.jp/432x432.png" alt="">
+                    </div>
+                    <div class="column-detail__article__sns">
+                        <div class="column-detail__article__sns-list">
+                            <a class="column-detail__article__sns-box" href=""><img src="{% if path %}{{ path }}{% endif %}./assets/img/common/sns-icon01.svg" alt=""></a>
+                            <a class="column-detail__article__sns-box" href=""><img src="{% if path %}{{ path }}{% endif %}./assets/img/common/sns-icon02.svg" alt=""></a>
+                            <a class="column-detail__article__sns-box" href=""><img src="{% if path %}{{ path }}{% endif %}./assets/img/common/sns-icon03.svg" alt=""></a>
+                        </div>
+                    </div>
+                    <p class="column-detail__article__txt">記事説明文が入ります。記事説明文が入ります。記事説明文が入ります。記事説明文が入ります。記事説明文が入ります。記事説明文が入ります。記事説明文が入ります。記事説明文が入ります。記事説明文が入ります。記事説明文が入ります。記事説明文が入ります。記事説明文が入ります。記事説明文が入ります。記事説明文が入ります。</p>
+                </div>
+
+                
+               
+
+                <div class="column-detail__article__toc">
+                    <h2 class="column-detail__article__toc__heading">目次</h2>
+                    <ul class="column-detail__article__toc__list">
+                        <li class="column-detail__article__toc__item"><a href="#">目次が入ります。目次が入ります。目次が入ります。目次が入ります。</a></li>
+                        <li class="column-detail__article__toc__item"><a href="#">目次が入ります</a></li>
+                        <li class="column-detail__article__toc__item"><a href="#">目次が入ります</a></li>
+                        <li class="column-detail__article__toc__item"><a href="#">目次が入ります</a></li>
+                    </ul>
+                </div>
+
+                <div class="column-detail__article__body">
+                    <h3>段落（タイトル）が入ります。段落（タイトル）が入ります。段落（タイトル）が入ります。</h3>
+                    <img src="https://placehold.jp/784x498.png" alt="">
+                    <p>段落（本文）が入ります。段落（本文）が入ります。段落（本文）が入ります。段落（本文）が入ります。段落（本文）が入ります。段落（本文）が入ります。段落（本文）が入ります。段落（本文）が入ります。段落（本文）が入ります。段落（本文）が入ります。段落（本文）が入ります。段落（本文）が入ります。段落（本文）が入ります。段落（本文）が入ります。<br><br>段落（本文）が入ります。段落（本文）が入ります。段落（本文）が入ります。段落（本文）が入ります。段落（本文）が入ります。段落（本文）が入ります。段落（本文）が入ります。段落（本文）が入ります。段落（本文）が入ります。段落（本文）が入ります。段落（本文）が入ります。段落（本文）が入ります。段落（本文）が入ります。段落（本文）が入ります。段落（本文）が入ります。段落（本文）が入ります。段落（本文）が入ります。段落（本文）が入ります。</p>
+
+                    <div class="column-detail__article__pickup">
+                        <a href="" class="flex">
+                            <img class="column-detail__article__pickup__img" src="https://placehold.jp/135x135.png" alt="">
+                            <div class="column-detail__article__pickup__dec">
+                                <em class="column-detail__article__pickup__heading">コラムタイトルが入ります。コラムタイトルが入ります。コラムタイトルが入ります。コラムタイトルが入ります。コラムタイトルが入ります。</em>
+                                <span class="column-detail__article__pickup__lead">リード文が入ります。リード文が入ります。リード文が入ります。リード文が入ります。リード文が入ります。リード文が入ります。リード文が入ります。リード…</span>
+                            </div>
+                        </a>
+                    </div>
+                    <h4>小見出し（タイトル）が入ります。小見出し（タイトル）が入ります。小見出し（タイトル）が入ります。小見出し（タイトル）が入ります。</h4>
+                    <p>小見出し（本文）が入ります。小見出し（本文）が入ります。小見出し（本文）が入ります。小見出し（本文）が入ります。小見出し（本文）が入ります。小見出し（本文）が入ります。小見出し（本文）が入ります。小見出し（本文）が入ります。小見出し（本文）が入ります。<br>
+                    小見出し（本文）が入ります。小見出し（本文）が入ります。小見出し（本文）が入ります。小見出し（本文）が入ります。小見出し（本文）が入ります。小見出し（本文）が入ります。小見出し（本文）が入ります。小見出し（本文）が入ります。小見出し（本文）が入ります。<br>
+                    小見出し（本文）が入ります。小見出し（本文）が入ります。小見出し（本文）が入ります。<br>
+                    <br>
+                    小見出し（本文）が入ります。小見出し（本文）が入ります。小見出し（本文）が入ります。</p>
+
+                    <div class="column-detail__article__documents">
+                        <h2 class="ttl-secondary ttl-secondary--al02 column-detail__article__recommended__ttl">
+                            <em>DOCUMENTS</em>
+                            <span>お役立ち資料</span>
+                        </h2>
+                        <div class="column-detail__article__documents__wrap flex">
+                            <div class="column-detail__article__documents__img">
+                                <img src="https://placehold.jp/177x201.png" alt="">
+                            </div>
+                            <div class="column-detail__article__documents__dec">
+                                <em class="column-detail__article__documents__heading">資料タイトルが入ります。資料タイトルが入ります。資料タイトルが入ります。資料タイトルが入ります。資料タイトルが入ります。</em>
+                                <span class="column-detail__article__documents__lead">リード文が入ります。リード文が入ります。リード文が入ります。リード文が入ります。リード文が入ります。リード文が入ります。リード文が入ります。リード…</span>
+                            </div>
+                        </div>
+                        <div class="to-document__btn">
+                            <a class="btn btn--secondary btn--to-document" href="">お役立ち資料を<br class="sp-only">ダウンロード</a>
+                        </div>
+                    </div>
+
+                    <div class="column-detail__article__recommended">
+                        <h2 class="ttl-secondary ttl-secondary--al02 column-detail__article__recommended__ttl">
+                            <em>RECOMMENDED<br>COLUMNS</em>
+                            <span>関連コラム</span>
+                        </h2>
+                        <ul class="column-detail__article__recommended__list">
+                            <li class="column-detail__article__recommended__item">
+                                <a href="#" class="flex">
+                                    <img class="column-detail__article__recommended__img" src="https://placehold.jp/135x135.png" alt="">
+                                    <div class="column-detail__article__recommended__dec">
+                                    <em class="column-detail__article__recommended__heading">コラムタイトルが入ります。コラムタイトルが入ります。コラムタイトルが入ります。コラムタイトルが入ります。</em>
+                                    <span class="column-detail__article__recommended__lead">リード文が入ります。リード文が入ります。リード文が入ります。リード文が入ります。リード文が入ります。リード文が入ります。リード文が入ります。リード…</span>
+
+                                </div>
+                                </a>
+                            </li>
+                            <li class="column-detail__article__recommended__item">
+                                <a href="#" class="flex">
+                                    <img class="column-detail__article__recommended__img" src="https://placehold.jp/135x135.png" alt="">
+                                    <div class="column-detail__article__recommended__dec">
+                                    <em class="column-detail__article__recommended__heading">コラムタイトルが入ります。コラムタイトルが入ります。コラムタイトルが入ります。コラムタイトルが入ります。</em>
+                                    <span class="column-detail__article__recommended__lead">リード文が入ります。リード文が入ります。リード文が入ります。リード文が入ります。リード文が入ります。リード文が入ります。リード文が入ります。リード…</span>
+                                </div>
+                                </a>
+                            </li>
+                            <li class="column-detail__article__recommended__item">
+                                <a href="#" class="flex">
+                                    <img class="column-detail__article__recommended__img" src="https://placehold.jp/135x135.png" alt="">
+                                    <div class="column-detail__article__recommended__dec">
+                                        <em class="column-detail__article__recommended__heading">コラムタイトルが入ります。コラムタイトルが入ります。コラムタイトルが入ります。コラムタイトルが入ります。</em>
+                                        <span class="column-detail__article__recommended__lead">リード文が入ります。リード文が入ります。リード文が入ります。リード文が入ります。リード文が入ります。リード文が入ります。リード文が入ります。リード…</span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="column-detail__article__recommended__item">
+                                <a href="#" class="flex">
+                                    <img class="column-detail__article__recommended__img" src="https://placehold.jp/135x135.png" alt="">
+                                    <div class="column-detail__article__recommended__dec">
+                                        <em class="column-detail__article__recommended__heading">コラムタイトルが入ります。コラムタイトルが入ります。コラムタイトルが入ります。コラムタイトルが入ります。</em>
+                                        <span class="column-detail__article__recommended__lead">リード文が入ります。リード文が入ります。リード文が入ります。リード文が入ります。リード文が入ります。リード文が入ります。リード文が入ります。リード…</span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="column-detail__article__recommended__item">
+                                <a href="#" class="flex">
+                                    <img class="column-detail__article__recommended__img" src="https://placehold.jp/135x135.png" alt="">
+                                    <div class="column-detail__article__recommended__dec">
+                                        <em class="column-detail__article__recommended__heading">コラムタイトルが入ります。コラムタイトルが入ります。コラムタイトルが入ります。コラムタイトルが入ります。</em>
+                                        <span class="column-detail__article__recommended__lead">リード文が入ります。リード文が入ります。リード文が入ります。リード文が入ります。リード文が入ります。リード文が入ります。リード文が入ります。リード…</span>
+                                    </div>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                
+            </article>
+
+            <div class="column-detail__side">
+                <div class="column-detail__side__img pc-only">
+                    <img src="https://placehold.jp/432x432.png" alt="">
+                </div>
+                <aside class="aside">
+                    <search class="aside__search">
+                        <form id="searchform" action="">
+                            <input type="search" id="search" name="search" placeholder="キーワードから探す" />
+                            <button type="submit">SEARCH</button>
+                        </form>
+                    </search>
+                    {% include 'component/aside-category.njk' %}
+                    {% include 'component/aside-recommended-columns.njk' %}
+                    {% include 'component/aside-contact.njk' %}
+                </aside>
+            </div>
+        </div>
+    </section>
+
+</main>
+
+{% endblock %}

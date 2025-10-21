@@ -1,0 +1,19 @@
+@use "../1-tools/vars";
+.to-service-document {
+
+    margin: 160px auto;
+
+    &__btn {
+        margin-top: 80px;
+        display: flex;
+        flex-flow: row wrap;
+        justify-content: center;
+        gap: 0 96px;
+
+        @media #{vars.$sp} {
+            gap: calc(48 / 780 * 100vw) 0;
+			      width: 82%;
+            margin: calc(64 / 780 * 100vw) auto 0;
+		    }
+    }
+}

@@ -1,0 +1,124 @@
+{% extends "layout/default.njk" %}
+
+{# Custom SEO tags, leave blank to apply the default values #}
+{% set title = "" %}
+{% set description = "" %}
+{% set keywords = "" %}
+
+{# Page settings and also body class #}
+{% set page = "" %}
+
+{# Custom tags before </head> #}
+{% block customHead %}
+{% endblock %}
+
+{# Custom relative path #}
+{% set path = "." %}
+
+{# Custom tags before </body> #}
+{% block customJs %}
+{% endblock %}
+
+{# Main content #}
+{% block content %}
+
+<main>
+    {% include 'partial/fix-bnr.njk' %}
+
+    <!-- hero -->
+    <section id="case-hero" class="case-hero">
+        <div class="case-hero__bg fadein-up-zoom02"></div>
+        <div class="container">
+            <h1 class="ttl-secondary ttl-secondary--al case-hero__ttl">
+                <em class="fadein-txt-w2">WORK / CASES</em>
+                <span class="fadein-line2"><i class="fadein-txt-w2">実績・事例紹介</i></span>
+            </h1>
+            <p class="case-hero__txt fadein-txt-w2">高い品質・デザイン性コンサルティング力で<br class="pc-only">多くのお客様に選ばれています</p>
+        </div>
+    </section>
+
+    <!-- 実績・事例 -->
+    <section id="case" class="case container">
+        <div id="navigation" class="case__tab">
+            <ul class="flex">
+                <li class="case__tab-item current-item">
+                    <a href="">ファッション系・オフィス</a>
+                </li>
+                <li class="case__tab-item">
+                    <a href="">サービス</a>
+                </li>
+                <li class="case__tab-item">
+                    <a href="">ワーキング</a>
+                </li>
+            </ul>
+            <span id="slide-line"></span>
+        </div>
+        <ul class="case__list flex">
+            <li class="case__item">
+                <a href="/case-detail/">
+                    <div class="case__thumb"><img src="https://placehold.jp/576x576.png" alt=""></div>
+                    <span class="case__category">カテゴリ名</span>
+                    <h3 class="case__heading">実績・事例の企業名が入ります。実績・事例の企業名が入ります。実績・事例の企業名が入ります。実績・事例の企業名が入ります。実績・事例の企業名が入ります。
+                    </h3>
+                    <span class="case__lead">リード文がはいります。</span>
+                    <span class="case__day">〇〇〇〇〇〇用ユニフォーム</span>
+                </a>
+            </li>
+            <li class="case__item">
+                <a href="/case-detail/">
+                    <div class="case__thumb"><img src="https://placehold.jp/576x576.png" alt=""></div>
+                    <span class="case__category">カテゴリ名</span>
+                    <h3 class="case__heading">実績・事例の企業名が入ります。</h3>
+                    <span class="case__lead">リード文がはいります。</span>
+                    <span class="case__day">〇〇〇〇〇〇用ユニフォーム</span>
+                </a>
+            </li>
+            <li class="case__item">
+                <a href="/case-detail/">
+                    <div class="case__thumb"><img src="https://placehold.jp/576x576.png" alt=""></div>
+                    <span class="case__category">カテゴリ名</span>
+                    <h3 class="case__heading">実績・事例の企業名が入ります。</h3>
+                    <span class="case__lead">リード文がはいります。</span>
+                    <span class="case__day">〇〇〇〇〇〇用ユニフォーム</span>
+                </a>
+            </li>
+            <li class="case__item">
+                <a href="/case-detail/">
+                    <div class="case__thumb"><img src="https://placehold.jp/576x576.png" alt=""></div>
+                    <span class="case__category">カテゴリ名</span>
+                    <h3 class="case__heading">実績・事例の企業名が入ります。</h3>
+                    <span class="case__lead">リード文がはいります。</span>
+                    <span class="case__day">〇〇〇〇〇〇用ユニフォーム</span>
+                </a>
+            </li>
+            <li class="case__item">
+                <a href="/case-detail/">
+                    <div class="case__thumb"><img src="https://placehold.jp/576x576.png" alt=""></div>
+                    <span class="case__category">カテゴリ名</span>
+                    <h3 class="case__heading">実績・事例の企業名が入ります。</h3>
+                    <span class="case__lead">リード文がはいります。</span>
+                    <span class="case__day">〇〇〇〇〇〇用ユニフォーム</span>
+                </a>
+            </li>
+            <li class="case__item">
+                <a href="/case-detail/">
+                    <div class="case__thumb"><img src="https://placehold.jp/576x576.png" alt=""></div>
+                    <span class="case__category">カテゴリ名</span>
+                    <h3 class="case__heading">実績・事例の企業名が入ります。</h3>
+                    <span class="case__lead">リード文がはいります。</span>
+                    <span class="case__day">〇〇〇〇〇〇用ユニフォーム</span>
+                </a>
+            </li>
+        </ul>
+        {% include 'component/pagination.njk' %}
+    </section>
+
+    <!-- お問合せ -->
+    {% include 'partial/to-contact.njk' %}
+
+    <!-- サービス資料・お役立ち資料はこちら -->
+    {% include 'partial/to-service-document.njk' %}
+
+</main>
+
+{% endblock %}

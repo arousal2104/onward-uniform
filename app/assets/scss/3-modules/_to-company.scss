@@ -1,0 +1,64 @@
+@use "../1-tools/vars";
+.to-company {
+    +* {
+        margin-top: 160px;
+
+        @media #{vars.$sp} {
+            margin-top: calc(112 / 780 * 100vw);
+          }
+    }
+
+    > .flex {
+        flex-flow: row;
+        gap: 72px;
+
+        @media #{vars.$sp} {
+            gap: 36px;
+            flex-flow: column;
+        }
+    }
+
+    &__block {
+        width: 576px;
+
+        @media #{vars.$sp} {
+            width: 100%;
+        }
+    }
+
+    &__txt {
+        font-size: 18px;
+        line-height: calc(45 / 18);
+        margin-top: 80px;
+
+        @media #{vars.$sp} {
+            margin-top: 0;
+            font-size: calc(32 / 780 * 100vw);
+            line-height: 2.2;
+        }
+    }
+
+    &__btn {
+        margin-top: 94px;
+        
+        @media #{vars.$sp} {
+            margin-top: calc(94 / 780 * 100vw);
+            text-align: center;
+        }
+    }
+
+    &__img {
+        margin-top: 156px;
+        width: 720px;
+        height: fit-content;
+
+        @media #{vars.$sp} {
+            margin-top: calc(64 / 780 * 100vw);
+            width: 100%;
+
+            +* {
+                margin-top: calc(96 / 780 * 100vw);
+            }
+        }
+    }
+}
